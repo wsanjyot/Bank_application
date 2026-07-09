@@ -26,7 +26,7 @@ accounts = st.session_state.accounts
 # Title
 # ==========================================
 
-st.title("🏦 Smart Banking Management System")
+st.title("🏦 Sanjyotsingh Smart Banking Management System")
 
 st.write(
     "Manage customer accounts using a simple Streamlit application."
